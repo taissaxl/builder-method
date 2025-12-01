@@ -1,0 +1,33 @@
+@startuml
+
+package "org.example" {
+
+    class Pet {
+        - codigo : int
+        - nome : String
+        - especie : String
+        - raca : String
+        - dataNascimento : Date
+        - nomeTutor : String
+        - telefoneContato : String
+        - observacoes : String
+    }
+
+    class PetBuilder {
+        - pet : Pet
+        + PetBuilder()
+        + build() : Pet
+        + setCodigo(codigo : int) : PetBuilder
+        + setNome(nome : String) : PetBuilder
+        + setEspecie(especie : String) : PetBuilder
+        + setRaca(raca : String) : PetBuilder
+        + setDataNascimento(dataNascimento : Date) : PetBuilder
+        + setNomeTutor(nomeTutor : String) : PetBuilder
+        + setTelefoneContato(telefoneContato : String) : PetBuilder
+        + setObservacoes(observacoes : String) : PetBuilder
+    }
+
+    PetBuilder --> "1" Pet
+}
+
+@enduml
